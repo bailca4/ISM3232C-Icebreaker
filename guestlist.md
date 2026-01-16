@@ -1,6 +1,6 @@
 +++++  
-Name: Amelina Ahmeti  
-Birthplace: Elbasan, Albania  
-Something unique about myself: I like to teach the skills to the students by enjoying learning. Producing a funny way of learning is my goal.  
+Name: Chelsea Bailey
+Birthplace: Jacksonville Beach, Florida  
+Something unique about myself: I love to teach yoga and anatomy. I want to be a Doctor of Physical Therapy.  
 +++++
 
